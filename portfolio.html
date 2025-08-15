@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naveena Katakam | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #2c3e50;
+      line-height: 1.6;
+    }
+
+    nav {
+      background-color: #ffffff;
+      padding: 15px 10%;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      gap: 30px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #2c3e50;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #0077b6;
+    }
+
+    header {
+      height: 100vh;
+      width: 100%;
+      background: url('https://img.freepik.com/premium-vector/abstract-mesh-background_34629-128.jpg') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      color: white;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 0;
+    }
+
+    header h1, header p {
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 60px 10%;
+      background-color: #ffffff;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      color: #0077b6;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 20px;
+      border: 3px solid #0077b6;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .skill-card {
+      background-color: #f0f4f8;
+      border: 1px solid #dce3ea;
+      padding: 15px 20px;
+      border-radius: 10px;
+      width: 180px;
+      text-align: center;
+      font-weight: 500;
+      transition: background 0.3s ease;
+    }
+
+    .skill-card:hover {
+      background-color: #e0ecf4;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .project {
+      background-color: #f0f4f8;
+      border: 1px solid #dce3ea;
+      border-radius: 10px;
+      overflow: hidden;
+      text-decoration: none;
+      color: #2c3e50;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: scale(1.03);
+    }
+
+    .project img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .project-title {
+      padding: 15px;
+      font-weight: 600;
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+    }
+
+    #contact a {
+      display: block;
+      text-align: center;
+      margin: 10px 0;
+      color: #0077b6;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Hi, I'm Naveena</h1>
+  <p>Aspiring AI/ML Engineer | Web Enthusiast | Creative Thinker</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="profile-pic">
+    <img src="Nav.jpg" alt="Naveena's Photo" />
+  </div>
+  <p style="text-align:center; max-width:600px; margin:0 auto;">
+    Hello! I am  Naveena passionate about creating AI-driven solutions and visually appealing designs. I love blending technology with creativity to make impactful projects.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <div class="skill-card">Python</div>
+    <div class="skill-card">MySQL</div>
+    <div class="skill-card">Data Analysis</div>
+    <div class="skill-card">HTML & CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">Creative Design</div>
+    <div class="skill-card">React</div>
+    <div class="skill-card">Node.js</div>
+    <div class="skill-card">Git & GitHub</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <a href="https://github.com/NaveenaKatakam259/resume-generator" target="_blank" class="project">
+      <img src="https://www.shutterstock.com/image-vector/tie-list-job-listing-icon-260nw-1487331803.jpg" alt="Resume Generator" />
+      <div class="project-title">Resume Generator</div>
+    </a>
+    <a href="https://github.com/NaveenaKatakam259/TaskManager" target="_blank" class="project">
+      <img src="https://images-platform.99static.com/8mc2pZDV0s_nXHMZOF--H-QhZzY=/500x500/top/smart/99designs-contests-attachments/20/20319/attachment_20319607" alt="Task Manager" />
+      <div class="project-title">Task Manager</div>
+    </a>
+    <a href="https://github.com/NaveenaKatakam259/Temperature_Converter" target="_blank" class="project">
+      <img src="https://i.pinimg.com/originals/c2/66/80/c26680ce00a095c317d7cc202eaf733d.gif" alt="Temperature-convertor" />
+      <div class="project-title">Temperature-convertor</div>
+
+      <a href="https://github.com/NaveenaKatakam259/codec-technologies_project2" target="_blank" class="project">
+      <img src="data:image/jpeg;base64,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" alt="AI-Powered Blog Platform" />
+      <div class="project-title">AI-Powered Blog Platform</div>
+
+      <a href="https://github.com/NaveenaKatakam259/codec-technologies_project1" target="_blank" class="project">
+      <img src="https://i.pinimg.com/736x/6f/7f/59/6f7f59ca9b0d6d395da186332b1b78dd.jpg" alt="Expense Tracker with budget Insights" />
+      <div class="project-title">Expense Tracker with budget Insights</div>
+
+
+    </a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <a href="mailto:naveenakatakam12@gmail.com">naveenakatakam12@gmail.com</a>
+  <a href="https://www.linkedin.com/in/naveena-katakam-a36239352/" target="_blank">Naveena's LinkedIn profile</a>
+</section>
+
+<footer>
+  <p>Code & soul, stitched together.</p>
+</footer>
+
+</body>
+</html>
